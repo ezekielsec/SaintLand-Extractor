@@ -144,6 +144,3 @@ This tool is intended **only** for scanning assets you own or have **explicit wr
 - If you find a leaked key on a system you do not own, **report it responsibly** to that vendor's security contact.
 - You are responsible for complying with all applicable laws (CFAA, Computer Misuse Act, GDPR, etc.) and with the target's terms of service.
 
-## License
-
-Add your license here (e.g., MIT).
